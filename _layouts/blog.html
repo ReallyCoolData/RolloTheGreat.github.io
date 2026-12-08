@@ -17,6 +17,17 @@
 layout: base
 ---
 
+<style>
+  .img-wrapper.aspect-ratio.sixteen-nine img {
+    max-height: 220px !important;
+    width: auto !important;
+    max-width: 100% !important;
+    margin: 0 auto;
+    display: block;
+  }
+</style>
+
+
 {% assign plugins = site.plugins | default:site.gems %}
 
 {% if plugins contains 'jekyll-paginate' %}

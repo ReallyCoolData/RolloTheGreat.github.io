@@ -25,6 +25,33 @@ layout: compress
 {% assign color       = page.accent_color | default:site.accent_color | default:'rgb(79,177,186)' %}
 {% assign theme_color = page.theme_color  | default:site.theme_color  | default:'rgb(8,46,57)' %}
 
+<style>
+  .img-wrapper.aspect-ratio.sixteen-nine {
+    aspect-ratio: auto !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin-top: 1rem !important;
+    overflow: visible !important;
+  }
+
+  .img-wrapper.aspect-ratio.sixteen-nine::before,
+  .img-wrapper.aspect-ratio.sixteen-nine::after {
+    display: none !important;
+    content: none !important;
+    padding: 0 !important;
+  }
+
+  .img-wrapper.aspect-ratio.sixteen-nine img {
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+  }
+</style>
+
 <head>
   {% include head/index.html %}
 </head>
