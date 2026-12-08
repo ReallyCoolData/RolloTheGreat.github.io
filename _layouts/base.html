@@ -45,9 +45,12 @@ layout: compress
 
   .img-wrapper.aspect-ratio.sixteen-nine img {
     position: static !important;
-    width: 100% !important;
+    width: auto !important;
+    max-width: 100% !important;
     height: auto !important;
-    max-height: none !important;
+    max-height: 55vh !important;
+    margin: 0 auto;
+    display: block;
     object-fit: contain !important;
   }
 </style>
